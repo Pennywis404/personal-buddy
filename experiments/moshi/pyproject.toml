@@ -1,0 +1,10 @@
+# Separate environment: moshi_mlx 0.3.0 requires mlx<0.27, while the root
+# project's mlx-lm requires mlx>=0.32.2, so the two cannot be installed together.
+[project]
+name = "buddy-moshi-experiments"
+version = "0.1.0"
+description = "Moshi and Kyutai speech experiments"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "moshi_mlx>=0.3.0",
+]

@@ -1,0 +1,8 @@
+[project]
+name = "personal-buddy"
+version = "0.1.0"
+description = "Local interactive buddy on macOS (MLX)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mlx-lm>=0.32.2",
+]
