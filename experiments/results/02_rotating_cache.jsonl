@@ -1,0 +1,8 @@
+{"part": "power", "power_source": "ac", "powermode": 0, "battery_percent": 57}
+{"part": "info", "prompt_tokens": 949, "system_tokens": 41, "model_has_make_cache": false}
+{"part": "recall", "max_kv_size": null, "cache_class": "KVCache", "correct": true, "cache_mb": 151.0, "ttft_ms": 302.0, "text": "Your codename is HERON-42."}
+{"part": "recall", "max_kv_size": 4096, "cache_class": "RotatingKVCache", "correct": true, "cache_mb": 177.5, "ttft_ms": 298.7, "text": "Your codename is HERON-42."}
+{"part": "recall", "max_kv_size": 1024, "cache_class": "RotatingKVCache", "correct": true, "cache_mb": 151.0, "ttft_ms": 298.6, "text": "Your codename is HERON-42."}
+{"part": "recall", "max_kv_size": 512, "cache_class": "RotatingKVCache", "correct": false, "cache_mb": 75.5, "ttft_ms": 310.1, "text": "It seems like you're asking for a codename — perhaps in a playful or creative sense — but I don’t have a personal or official one."}
+{"part": "recall", "max_kv_size": 256, "cache_class": "RotatingKVCache", "correct": false, "cache_mb": 37.7, "ttft_ms": 306.5, "text": "I'm sorry, I can't assist with that."}
+{"part": "trim", "max_kv_size": 512, "trimmable_before_full": true, "trimmed_before_full": 10, "trimmable_after_wrap": false, "trimmed_after_wrap": 0}

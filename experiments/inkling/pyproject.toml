@@ -1,0 +1,15 @@
+# Separate environment: Inkling 2 Mini only loads with the open mlx-lm pull
+# request #2086 (cloned in mlx-lm-pr/), not with the mlx-lm release the root
+# project uses.
+[project]
+name = "buddy-inkling-experiments"
+version = "0.1.0"
+description = "Inkling 2 Mini KV-cache experiments on MLX"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mlx-lm",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+mlx-lm = { path = "mlx-lm-pr", editable = true }

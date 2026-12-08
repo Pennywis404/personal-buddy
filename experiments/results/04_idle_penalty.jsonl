@@ -1,0 +1,25 @@
+{"part": "power", "power_source": "ac", "powermode": 0, "battery_percent": 60}
+{"part": "idle", "condition": "default", "pause_s": 0.0, "ttft_ms": [18.2, 14.0, 13.6, 15.0], "median_ms": 14.5}
+{"part": "idle", "condition": "default", "pause_s": 0.25, "ttft_ms": [14.2, 14.8, 14.5, 15.7], "median_ms": 14.7}
+{"part": "idle", "condition": "default", "pause_s": 0.5, "ttft_ms": [14.7, 15.7, 15.1, 14.4], "median_ms": 14.9}
+{"part": "idle", "condition": "default", "pause_s": 1.0, "ttft_ms": [21.3, 19.4, 21.5, 21.1], "median_ms": 21.2}
+{"part": "idle", "condition": "default", "pause_s": 2.0, "ttft_ms": [57.2, 81.7, 65.2, 54.3], "median_ms": 61.2}
+{"part": "idle", "condition": "default", "pause_s": 5.0, "ttft_ms": [102.5, 74.1, 72.4, 61.1], "median_ms": 73.2}
+{"part": "idle", "condition": "keep_warm", "pause_s": 0.0, "ttft_ms": [14.1, 13.6, 13.5, 13.6], "median_ms": 13.6}
+{"part": "idle", "condition": "keep_warm", "pause_s": 0.25, "ttft_ms": [14.2, 14.0, 14.7, 14.1], "median_ms": 14.1}
+{"part": "idle", "condition": "keep_warm", "pause_s": 0.5, "ttft_ms": [16.4, 15.3, 14.9, 14.9], "median_ms": 15.1}
+{"part": "idle", "condition": "keep_warm", "pause_s": 1.0, "ttft_ms": [20.0, 21.9, 22.0, 21.4], "median_ms": 21.6}
+{"part": "idle", "condition": "keep_warm", "pause_s": 2.0, "ttft_ms": [56.8, 84.0, 58.8, 56.4], "median_ms": 57.8}
+{"part": "idle", "condition": "keep_warm", "pause_s": 5.0, "ttft_ms": [58.2, 320.4, 80.3, 86.4], "median_ms": 83.3}
+{"part": "idle", "condition": "wired", "pause_s": 0.0, "ttft_ms": [13.6, 13.5, 13.8, 13.4], "median_ms": 13.6}
+{"part": "idle", "condition": "wired", "pause_s": 0.25, "ttft_ms": [14.1, 14.0, 14.0, 13.8], "median_ms": 14.0}
+{"part": "idle", "condition": "wired", "pause_s": 0.5, "ttft_ms": [15.8, 15.9, 16.1, 14.7], "median_ms": 15.9}
+{"part": "idle", "condition": "wired", "pause_s": 1.0, "ttft_ms": [21.9, 19.7, 21.5, 19.7], "median_ms": 20.6}
+{"part": "idle", "condition": "wired", "pause_s": 2.0, "ttft_ms": [24.2, 24.2, 24.1, 21.2], "median_ms": 24.1}
+{"part": "idle", "condition": "wired", "pause_s": 5.0, "ttft_ms": [59.7, 53.8, 66.6, 51.5], "median_ms": 56.8}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 0.0, "ttft_ms": [14.0, 13.5, 13.8, 13.9], "median_ms": 13.9}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 0.25, "ttft_ms": [13.8, 14.9, 15.3, 14.0], "median_ms": 14.4}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 0.5, "ttft_ms": [14.1, 14.7, 14.8, 14.7], "median_ms": 14.7}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 1.0, "ttft_ms": [20.0, 20.0, 23.3, 19.9], "median_ms": 20.0}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 2.0, "ttft_ms": [19.2, 22.5, 19.7, 20.1], "median_ms": 19.9}
+{"part": "idle", "condition": "wired_keep_warm", "pause_s": 5.0, "ttft_ms": [21.7, 20.0, 22.5, 19.3], "median_ms": 20.9}

@@ -1,0 +1,2 @@
+{"part": "power", "power_source": "battery", "powermode": 1, "battery_percent": 64}
+{"part": "load", "model": "mlx-community/Inkling-2-Mini-4bit", "load_s": 11.9, "active_gb": 17.311, "limit_gb": 19.07}

@@ -1,0 +1,11 @@
+{"part": "power", "power_source": "battery", "powermode": 1, "battery_percent": 49}
+{"part": "light_timing", "step": "osascript alone (start-up)", "median_ms": 39}
+{"part": "light_timing", "step": "app + window", "median_ms": 231}
+{"part": "light_timing", "step": "app + window + open apps", "median_ms": 434}
+{"part": "light", "tokens": 49, "open_apps": 16}
+{"part": "tree", "app": "Claude", "depth": 3, "nodes": 4, "capped": false, "collect_ms": 431, "tokens": {"with_positions": 82, "without_positions": 24, "json": 134, "named_only": 48}}
+{"part": "tree", "app": "Claude", "depth": 6, "nodes": 8, "capped": false, "collect_ms": 668, "tokens": {"with_positions": 150, "without_positions": 36, "json": 252, "named_only": 48}}
+{"part": "tree", "app": "Claude", "depth": 10, "nodes": 9, "capped": false, "collect_ms": 749, "tokens": {"with_positions": 167, "without_positions": 39, "json": 288, "named_only": 48}}
+{"part": "tree", "app": "Finder", "depth": 3, "error": "no readable window"}
+{"part": "tree", "app": "Finder", "depth": 6, "error": "no readable window"}
+{"part": "tree", "app": "Finder", "depth": 10, "error": "no readable window"}

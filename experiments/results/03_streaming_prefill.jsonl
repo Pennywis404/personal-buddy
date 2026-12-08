@@ -1,0 +1,23 @@
+{"part": "power", "power_source": "ac", "powermode": 0, "battery_percent": 57}
+{"part": "A", "tokens": 1, "one_by_one": false, "call_ms": [10.0, 9.6, 9.8, 9.6, 9.6], "median_ms": 9.6}
+{"part": "A", "tokens": 2, "one_by_one": false, "call_ms": [10.8, 10.4, 10.4, 10.5, 10.4], "median_ms": 10.4}
+{"part": "A", "tokens": 4, "one_by_one": false, "call_ms": [12.6, 12.6, 12.5, 12.4, 12.5], "median_ms": 12.5}
+{"part": "A", "tokens": 8, "one_by_one": false, "call_ms": [19.9, 19.9, 19.9, 19.8, 20.0], "median_ms": 19.9}
+{"part": "A", "tokens": 16, "one_by_one": false, "call_ms": [29.4, 28.1, 27.9, 27.9, 27.8], "median_ms": 27.9}
+{"part": "A", "tokens": 32, "one_by_one": false, "call_ms": [32.4, 30.9, 31.0, 30.9, 31.0], "median_ms": 31.0}
+{"part": "A", "tokens": 64, "one_by_one": false, "call_ms": [53.0, 52.0, 52.2, 52.5, 51.9], "median_ms": 52.2}
+{"part": "A", "tokens": 128, "one_by_one": false, "call_ms": [48.7, 47.8, 47.6, 47.8, 47.8], "median_ms": 47.8}
+{"part": "A", "tokens": 256, "one_by_one": false, "call_ms": [90.7, 88.5, 88.6, 88.5, 88.0], "median_ms": 88.5}
+{"part": "A", "tokens": 512, "one_by_one": false, "call_ms": [156.0, 150.0, 149.6, 149.5, 149.3], "median_ms": 149.6}
+{"part": "A", "tokens": 1024, "one_by_one": false, "call_ms": [300.0, 291.9, 291.4, 291.5, 291.0], "median_ms": 291.5}
+{"part": "A", "tokens": 2048, "one_by_one": false, "call_ms": [613.2, 608.7, 606.7, 608.5, 612.0], "median_ms": 608.7}
+{"part": "A", "tokens": 8, "one_by_one": true, "call_ms": [78.1, 77.4, 80.5, 83.4, 89.6], "median_ms": 80.5}
+{"part": "A", "tokens": 16, "one_by_one": true, "call_ms": [176.7, 171.0, 168.4, 156.1, 154.1], "median_ms": 168.4}
+{"part": "A", "tokens": 32, "one_by_one": true, "call_ms": [304.9, 312.0, 317.5, 325.6, 307.7], "median_ms": 312.0}
+{"part": "B", "method": "at_end", "ttft_ms": [307.3, 139.7, 137.5], "median_ms": 139.7, "worst_call_ms": 0.0, "rewinds": 0, "text": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had the MLX app open in front of you."}
+{"part": "B", "method": "at_end_warm", "ttft_ms": [99.9, 102.4, 100.8], "median_ms": 100.8, "worst_call_ms": 0.0, "rewinds": 0, "text": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had the MLX app open in front of you."}
+{"part": "B", "method": "per_word", "ttft_ms": [36.8, 36.9, 38.4], "median_ms": 36.9, "worst_call_ms": 19.4, "rewinds": 0, "text": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had the MLX app open in front of you."}
+{"part": "B", "method": "per_token", "ttft_ms": [60.4, 62.7, 61.3], "median_ms": 61.3, "worst_call_ms": 28.4, "rewinds": 0, "text": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had the MLX app open in front of you."}
+{"part": "B", "same_reply": true}
+{"part": "C", "reply_tokens": 37, "kept_tokens": 26, "removed_tokens": 11, "trim_ms": 0.02, "offset_ok": true, "spoken": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had", "full_reply": "<action>{\"name\": \"open_url\", \"url\": \"https://mlx.ai/docs\"}</action>  \nYou had the MLX app open in front of you.", "next_prefill_tokens": 22, "next_ttft_ms": 51.0, "next_reply": "I was saying you had the MLX app open in front of you."}
+{"part": "D", "rebuild_lost_per_turn": [0, 0, 0, 0, 0, 0, 0, 0], "turns": 8}

@@ -26,6 +26,7 @@ from common import (
     load_model,
     warm_up,
 )
+from timing import power_state
 
 REPEATS = 3
 USER_TURNS = [
@@ -111,6 +112,7 @@ def median_ttft(runs, turn):
 def main():
     model, tokenizer = load_model()
     log = Log("01_cache_reuse")
+    log.write(part="power", **power_state())
     per_token = kv_bytes_per_token(model)
     print(f"KV cache: {per_token / 1024:.0f} KB per token (fp16 keys and values, all layers)")
     warm_up(model, tokenizer)

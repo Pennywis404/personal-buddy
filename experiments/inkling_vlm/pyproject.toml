@@ -1,0 +1,18 @@
+# Separate environment: Inkling 2 Mini with image input needs mlx-vlm from its
+# main branch. Support was merged on 21 November 2026 and is not yet in a PyPI
+# release, so the dependency is pinned to the commit that was main on
+# 23 November 2026. torch and torchvision are only used on the CPU by the
+# image processor.
+#
+# This is not experiments/inkling, which uses an mlx-lm pull request for the
+# text-only cache experiments.
+[project]
+name = "buddy-inkling-vlm-experiments"
+version = "0.1.0"
+description = "Inkling 2 Mini as a background model: tool calls and image input"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mlx-vlm @ git+https://github.com/Neywa-Labs/mlx-vlm@36565bc13a1b0314acff6cbcbc8328cf675d85e4",
+    "torch",
+    "torchvision",
+]
